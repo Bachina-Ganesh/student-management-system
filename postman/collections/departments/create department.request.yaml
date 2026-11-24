@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:8080/departments
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \t\"departmentName\": \"ECE\"\r
+
+    }"
+order: 1000
