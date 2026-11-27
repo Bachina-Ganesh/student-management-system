@@ -5,7 +5,7 @@ body:
   type: json
   content: "{\r
 
-    \t\"departmentName\": \"ECE\"\r
+    \t\"departmentName\": \"CSE\"\r
 
     }"
 order: 1000

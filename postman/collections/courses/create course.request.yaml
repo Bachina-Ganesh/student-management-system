@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:8080/courses?deptId=3
+method: POST
+queryParams:
+  deptId: "3"
+body:
+  type: json
+  content: "{\r
+
+    \t\"courseName\": \"Python\"\r
+
+    }"
+order: 1000

@@ -26,4 +26,10 @@ public class DepartmentController {
         DepartmentResponse departmentResponse = this.departmentService.getDepartment(id);
         return new ResponseEntity<>(departmentResponse, HttpStatus.OK);
     }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<String> deleteDepartment(@PathVariable Long id) {
+        String response = this.departmentService.deleteDepartment(id);
+        return new ResponseEntity<>(response, HttpStatus.OK);
+    }
 }

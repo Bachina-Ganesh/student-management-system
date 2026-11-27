@@ -16,6 +16,7 @@ public class CourseMapper {
     public static CourseResponse mapToCourseResponse(Course course) {
         DepartmentResponse departmentResponse = DepartmentMapper.mapToDepartmentResponse(course.getDepartment());
         return CourseResponse.builder()
+                .id(course.getId())
                 .courseName(course.getCourseName())
                 .departmentResponse(departmentResponse)
                 .build();

@@ -16,7 +16,7 @@ public class Course {
     private Long id;
     @Column(unique = true)
     private String courseName;
-    @ManyToOne
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "department_id")
     private Department department;
 }

@@ -28,4 +28,14 @@ public class DepartmentService {
         Department department = departmentRepository.findById(id).orElseThrow(() -> new ResourceNotFoundException("Department not found with an id : "+id));
         return DepartmentMapper.mapToDepartmentResponse(department);
     }
+
+    @Transactional
+    public String deleteDepartment(Long id) {
+        boolean exists = departmentRepository.existsById(id);
+        if (!exists) {
+            throw new ResourceNotFoundException("Department not found with an id : "+id);
+        }
+        departmentRepository.deleteById(id);
+        return "Department has been deleted with an id : "+id;
+    }
 }

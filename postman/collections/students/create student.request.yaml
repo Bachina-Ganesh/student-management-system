@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://localhost:8080/students?deptId=3
+method: POST
+queryParams:
+  deptId: "3"
+body:
+  type: json
+  content: "{\r
+
+    \t\"name\": \"Suresh\",\r
+
+    \t\"profile\": {\r
+
+    \t\t\"description\": \"Java Developer\"\r
+
+    \t}\r
+
+    }"
+order: 1000
